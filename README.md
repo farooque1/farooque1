@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Farooque Shaikh</h1>
-<h3 align="center">Full Stack Developer |JAVASCRIPT + TS | React | NEXT.js | Node.js | Postgres DB </h3>
+<h3 align="center">Full Stack / Gen AI Developer |JAVASCRIPT + TS | React | NEXT.js | Node.js | Postgres DB </h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-India-green" />
